@@ -1,0 +1,3 @@
+# Traffic system API server
+
+Flask API server for the [traffic system](https://github.com/au-cyberlab/traffic-sim)
